@@ -1,0 +1,31 @@
+{
+  "name": "aib-be-pos-sp-b031",
+  "version": "1.0.0",
+  "description": "aib-be-pos-sp-b031",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index.js",
+    "format": "prettier --check .",
+    "format:write": "prettier --write ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Shamilvkdev/AIB-BE-POS-SP-B031.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Shamilvkdev/AIB-BE-POS-SP-B031/issues"
+  },
+  "homepage": "https://github.com/Shamilvkdev/AIB-BE-POS-SP-B031#readme",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10",
+    "pg": "^8.16.3",
+    "pg-hstore": "^2.3.4",
+    "prettier": "^3.6.2",
+    "sequelize": "^6.37.7"
+  }
+}
